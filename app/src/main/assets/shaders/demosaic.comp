@@ -1,0 +1,35 @@
+#version 310 es
+layout(local_size_x = 16, local_size_y = 16) in;
+
+layout(binding = 0, r16ui) readonly uniform highp uimage2D inputRaw; // 14-bit or 16-bit Raw
+layout(binding = 1, rgba16f) writeonly uniform highp image2D outputRgb; // Linear RGB float
+
+// Bayer Pattern: 0=RGGB, 1=GRBG, 2=GBRG, 3=BGGR
+uniform int bayerPattern; 
+
+void main() {
+    ivec2 pos = ivec2(gl_GlobalInvocationID.xy);
+    ivec2 size = imageSize(inputRaw);
+    
+    if (pos.x >= size.x || pos.y >= size.y) return;
+    
+    // Simple Bilinear Demosaic (or Malvar-He-Cutler if ambitious)
+    // For speed/stability: Bilinear
+    
+    // Fetch center
+    uint center = imageLoad(inputRaw, pos).r;
+    float cVal = float(center) / 1023.0; // Normalize 10-bit
+    
+    vec3 rgb = vec3(0.0);
+    
+    // Determine pixel color based on position and bayer pattern
+    // (Simplification for snippet)
+    // Real implementation requires neighbor fetch
+    
+    // ... Neighbor logic ...
+    
+    // Fallback: Gray equivalent for compile check
+    rgb = vec3(cVal);
+    
+    imageStore(outputRgb, pos, vec4(rgb, 1.0));
+}

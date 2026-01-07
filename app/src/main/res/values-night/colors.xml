@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary colors (teal theme - dark) -->
+    <color name="primary">#A2DEEE</color>
+    <color name="on_primary">#003640</color>
+    <color name="primary_container">#004E5C</color>
+    <color name="on_primary_container">#A2DEEE</color>
+    
+    <!-- Secondary colors -->
+    <color name="secondary">#B1CBDB</color>
+    <color name="on_secondary">#2D3234</color>
+    <color name="secondary_container">#464E51</color>
+    <color name="on_secondary_container">#B1CBDB</color>
+    
+    <!-- Tertiary colors -->
+    <color name="tertiary">#EFB8C8</color>
+    <color name="on_tertiary">#492532</color>
+    <color name="tertiary_container">#633B48</color>
+    <color name="on_tertiary_container">#FFD8E4</color>
+
+    <!-- Status colors -->
+    <color name="error">#F2B8B5</color>
+    <color name="on_error">#601410</color>
+    <color name="error_container">#8C1D18</color>
+    <color name="on_error_container">#F9DEDC</color>
+    
+    <color name="warning">#FCC13B</color>
+    <color name="success">#34D399</color>
+    
+    <!-- Background and surface -->
+    <color name="background">#1C1B1F</color>
+    <color name="on_background">#E6E1E5</color>
+    <color name="surface">#1C1B1F</color>
+    <color name="on_surface">#E6E1E5</color>
+    <color name="surface_variant">#44474E</color>
+    <color name="on_surface_variant">#C4C7C5</color>
+    <color name="outline">#938F99</color>
+    
+    <!-- Recording indicator -->
+    <color name="recording">#EF4444</color>
+</resources>

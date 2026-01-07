@@ -1,0 +1,26 @@
+<resources>
+    <!-- Display styles -->
+    <style name="TextAppearance.RawCamera.DisplayLarge" parent="TextAppearance.Material3.DisplayLarge" />
+    <style name="TextAppearance.RawCamera.DisplayMedium" parent="TextAppearance.Material3.DisplayMedium" />
+    <style name="TextAppearance.RawCamera.DisplaySmall" parent="TextAppearance.Material3.DisplaySmall" />
+    
+    <!-- Headline styles -->
+    <style name="TextAppearance.RawCamera.HeadlineLarge" parent="TextAppearance.Material3.HeadlineLarge" />
+    <style name="TextAppearance.RawCamera.HeadlineMedium" parent="TextAppearance.Material3.HeadlineMedium" />
+    <style name="TextAppearance.RawCamera.HeadlineSmall" parent="TextAppearance.Material3.HeadlineSmall" />
+    
+    <!-- Title styles -->
+    <style name="TextAppearance.RawCamera.TitleLarge" parent="TextAppearance.Material3.TitleLarge" />
+    <style name="TextAppearance.RawCamera.TitleMedium" parent="TextAppearance.Material3.TitleMedium" />
+    <style name="TextAppearance.RawCamera.TitleSmall" parent="TextAppearance.Material3.TitleSmall" />
+    
+    <!-- Body styles -->
+    <style name="TextAppearance.RawCamera.BodyLarge" parent="TextAppearance.Material3.BodyLarge" />
+    <style name="TextAppearance.RawCamera.BodyMedium" parent="TextAppearance.Material3.BodyMedium" />
+    <style name="TextAppearance.RawCamera.BodySmall" parent="TextAppearance.Material3.BodySmall" />
+    
+    <!-- Label styles -->
+    <style name="TextAppearance.RawCamera.LabelLarge" parent="TextAppearance.Material3.LabelLarge" />
+    <style name="TextAppearance.RawCamera.LabelMedium" parent="TextAppearance.Material3.LabelMedium" />
+    <style name="TextAppearance.RawCamera.LabelSmall" parent="TextAppearance.Material3.LabelSmall" />
+</resources>

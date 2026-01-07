@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/preview_container" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/black">
+
+    <!-- Camera Preview Surface -->
+    <com.raw.camera.ui.AutoFitTextureView android:id="@+id/camera_preview" android:layout_width="match_parent" android:layout_height="match_parent" />
+
+    <!-- Main HUD (Top Status Bar + Bottom Stacked Toolbars) -->
+    <com.raw.camera.ui.MainHudView android:id="@+id/main_hud" android:layout_width="match_parent" android:layout_height="match_parent" />
+
+    <!-- Level Overlay (Hidden by default) -->
+    <com.raw.camera.ui.overlay.HorizonLevelView android:id="@+id/horizon_view" android:layout_width="match_parent" android:layout_height="match_parent" android:visibility="gone" />
+
+    <!-- Ghost Overlay (Hidden by default) -->
+    <com.raw.camera.ui.overlay.GhostOverlayView android:id="@+id/ghost_view" android:layout_width="match_parent" android:layout_height="match_parent" android:visibility="gone" />
+
+    <!-- Settings Overlay (Hidden by default) -->
+    <com.raw.camera.ui.settings.SettingsOverlayView android:id="@+id/settings_overlay" android:layout_width="match_parent" android:layout_height="match_parent" android:visibility="gone" />
+
+    <!-- Onboarding / Permissions Overlay (Hidden by default) -->
+    <com.raw.camera.ui.OnboardingOverlayView android:id="@+id/onboarding_overlay" android:layout_width="match_parent" android:layout_height="match_parent" android:visibility="gone" />
+
+</FrameLayout>
